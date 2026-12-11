@@ -1,0 +1,11 @@
+{
+  "name": "lessbusy-garden-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LessBusy — a 3D garden flagship webshop (static Three.js + Shopify Storefront API), deployed on Vercel.",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 4180 --directory .",
+    "check": "node --check js/main.js && node --check js/scene.js && node --check js/shopify.js && node --check js/i18n.js && node --check js/moos.js && node --check js/config.js && node --check js/mini3d.js"
+  }
+}
