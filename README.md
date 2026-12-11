@@ -1,7 +1,10 @@
-# WOOZ Store — complete clone
+# LessBusy — 3D Garden Flagship Store
 
-Faithful reimplementation of [https://wooz.store](https://wooz.store) ("WOOZ Experience"),
-the 3D garden webshop, rebuilt as a static site (no build step).
+The LessBusy 3D garden flagship webshop — a walkable glasshouse store with
+products, bag + demo checkout, the Moos guide and the Another Universe hub,
+rebuilt as a static site (no build step).
+
+**Live:** https://lessbusy-garden.vercel.app/ · **Repo:** https://github.com/lokesh12dev/lessbusy-garden
 
 ## Run
 
@@ -18,6 +21,18 @@ for the Shopify catalogue (which falls back to bundled data) and the Three.js CD
 > Three.js is loaded from jsDelivr via import map (`index.html`). For a fully offline
 > deploy, vendor `three@0.170.0/build/three.module.js` + `examples/jsm/` and repoint
 > the import map.
+
+## Deploy (Vercel)
+
+Production is a static deploy (`vercel.json`: no build step, output = repo root,
+long-cache headers for `assets/` + `basis/`):
+
+```bash
+vercel --prod        # production deploy to https://lessbusy-garden.vercel.app
+```
+
+Every push to `main` can also auto-deploy if the GitHub repo is connected in
+Vercel; the CLI deploy above is the source of truth.
 
 ## What it is
 
